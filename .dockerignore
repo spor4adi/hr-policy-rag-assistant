@@ -1,0 +1,28 @@
+# Secrets
+.env
+.env.example
+.streamlit/secrets.toml
+
+# VCS / tooling
+.git
+.gitignore
+.claude/
+
+# Python caches
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+
+# Virtualenvs
+hr-rag/
+.venv/
+venv/
+
+# Not needed in the image
+docs/
+results/
+*.md
+langgraph.json
+deploy.env.yaml
+.DS_Store
+.langgraph_api/

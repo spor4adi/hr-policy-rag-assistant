@@ -1,0 +1,15 @@
+# Secrets
+.env
+deploy.env.yaml
+.streamlit/secrets.toml
+secrets.toml
+
+# Virtual environment and caches
+hr-rag/
+__pycache__/
+*.pyc
+
+# Misc
+.DS_Store
+.claude/
+.langgraph_api/
